@@ -1,0 +1,10 @@
+C:\Users\Cam\Beam-DB\target\debug\deps\alloc_no_stdlib-f2a3a2d7d07c4661.d: C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\lib.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\stack_allocator.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\init.rs
+
+C:\Users\Cam\Beam-DB\target\debug\deps\liballoc_no_stdlib-f2a3a2d7d07c4661.rmeta: C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\lib.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\stack_allocator.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\init.rs
+
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\lib.rs:
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs:
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs:
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\stack_allocator.rs:
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs:
+C:\Users\Cam\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\alloc-no-stdlib-2.0.4\src\init.rs:
